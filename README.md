@@ -1,105 +1,125 @@
 <h1 align="center">Hi, I'm Arhaan Alam 👋</h1>
 
 <p align="center">
-  <b>Aspiring Data Analyst / Business Analyst</b><br>
-  B.Tech Mathematics & Computing @ BCE Patna · Turning raw data into clear, actionable insights
+  <b>Software Engineer Intern candidate</b><br>
+  LLM agents · Semantic search · Python backends<br>
+  B.Tech Mathematics &amp; Computing @ BCE Patna
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-Data%20Analytics%20Internships-2ea44f?style=for-the-badge" alt="Open to internships">
+  <img src="https://img.shields.io/badge/Open%20to-Software%20Engineering%20Internships-2ea44f?style=for-the-badge" alt="Open to internships">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/arhaan07/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:arhaan77pro@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/arhaan77pro-cmyk/job-search"><img src="https://img.shields.io/badge/Featured%20Project-job--search-181717?style=for-the-badge&logo=github&logoColor=white" alt="job-search"></a>
 </p>
 
 ---
 
-## 🙋‍♂️ Who am I?
+## 👨‍💻 About me
 
-I'm a first-year **B.Tech Mathematics and Computing** student at **BCE Patna** who loves finding the story hidden inside data. I work with **SQL, Python, Excel, Tableau and Power BI** to clean data, explore it, and turn it into insights that help people make better decisions.
+First-year B.Tech student who likes building things that retrieve, rank and reason over data. I started in data analytics and moved into **LLM agents, search and backend engineering**. I measure my work with evals instead of guessing.
 
-- 🔍 Comfortable with data cleaning, EDA, funnel analysis and KPI reporting
-- 📊 Experienced in building dashboards and presenting findings to stakeholders
-- 🏆 **2nd place** in a college ideathon pitching competition
+- 🔎 Built a hybrid search engine and a tool-calling agent, evaluated on 35 hand-labeled queries
+- 🗄️ Designed a normalised SQL schema with per-user profiles
+- 🧪 Care about reliability: validated outputs, retries and guardrails
+- 🏆 2nd place, college ideathon pitching competition
 
-## 🔭 What am I currently working on?
+---
 
-- 📈 Building hands-on analytics projects (fraud detection, funnel analysis) and sharpening them with real-world datasets
-- 🗄️ Going deeper into **advanced SQL**, **statistics**, and **dashboard storytelling**
-- 🎓 Studying Mathematics, Probability, Linear Algebra and Programming as part of my B.Tech
-- 💼 Looking for a **Data / Business Analytics internship** where I can learn fast and add value
+## 🚀 Featured project: [job-search](https://github.com/arhaan77pro-cmyk/job-search)
 
-## 🛠️ Tools & Technologies
+Hybrid job retrieval over 4,000 LinkedIn postings, with an evaluation harness and a career agent on top.
 
-**Languages & Analysis**
+```mermaid
+flowchart LR
+    Q[User query] --> B[BM25 keyword ranking]
+    Q --> V[Embedding search]
+    B --> F[Reciprocal rank fusion]
+    V --> F
+    F --> R[Top-k jobs]
+    A[Career agent] -->|search_jobs| F
+    A -->|mark_job, skill_gap, update_profile| D[(SQLite)]
+```
+
+**Results on 35 hand-labeled queries**
+
+| Mode | MRR | Recall@10 | Precision@10 |
+|---|---|---|---|
+| BM25 | 0.861 | 0.540 | 0.711 |
+| Embeddings | 0.874 | 0.615 | 0.763 |
+| **Hybrid** | **0.900** | 0.602 | 0.760 |
+
+- On descriptive queries like "protect company systems from hackers", BM25 fell to **0.37 Recall@10** versus **0.63** for embeddings.
+- The agent once claimed to save a job without calling the tool. I fixed it with search-result grounding, id validation and a code-level guard.
+
+`Python` `SQLite` `FastAPI` `sentence-transformers` `Pydantic` `Streamlit`
+
+---
+
+## 📂 More projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [E-commerce Funnel Analysis](https://github.com/arhaan77pro-cmyk/ecommerce-funnel-analysis) | Found where users drop off across funnel stages; calculated conversion and drop-off rates to pinpoint the biggest bottlenecks | `SQL` `Python` `Excel` |
+| [Credit Card Fraud Detection](https://github.com/arhaan77pro-cmyk/Credit-Card-Fraud-Detection-) | Cleaned imbalanced transaction data and built a classifier, evaluated with precision, recall and F1-score | `Python` `Pandas` `Scikit-learn` `Matplotlib` |
+
+---
+
+## 🛠️ Tech stack
+
+**Languages and backend**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+
+**LLM, search and ML**
+
+![Hugging Face](https://img.shields.io/badge/sentence--transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=plotly&logoColor=white)
 
-**Visualization & Reporting**
-
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-
-**Dev Tools**
+**Tools and analytics**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
-**Core Skills:** Data Cleaning · Exploratory Data Analysis · Data Visualization · Data Storytelling · Statistical Analysis · KPI Analysis · Dashboards · Stakeholder Communication
-
-## 🚀 Featured Projects
-
-### 🕵️ Fraud Detection Analysis
-`Python` `Pandas` `Scikit-learn` `Matplotlib`
-
-Analyzed transaction data to uncover patterns and anomalies linked to fraud. Cleaned the data (missing values, outliers, class imbalance), built a classification model, and evaluated it with **precision, recall and F1-score**. Visualized which features were most associated with fraud and translated the results into actionable insights.
-
-👉 [View repository](https://github.com/arhaan77pro-cmyk)
-
-### 📉 Funnel Analysis
-`SQL` `Python` `Excel`
-
-Queried user-journey data across funnel stages to find where users drop off. Calculated **stage-wise conversion rates, drop-off rates and KPIs** to highlight the biggest bottlenecks, and presented recommendations to improve conversion.
-
-👉 [View repository](https://github.com/arhaan77pro-cmyk)
-
-## 💼 Experience & Certifications
-
-| Program | What I did |
-|---|---|
-| **Deloitte Australia** · Data Analytics Job Simulation (Forage) | Analyzed data in Excel, built a **Tableau dashboard** for reporting, and presented findings and recommendations to a client |
-| **Tata Group** · Data Visualization Job Simulation (Forage) | Framed business questions, built dashboards and visualizations, and communicated insights to stakeholders |
-
-## 🏆 Achievements
-
-- 🥈 **2nd Position**: College Ideathon pitching competition, pitched a solution to a panel of judges
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=arhaan77pro-cmyk&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arhaan77pro-cmyk&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-## 📫 How to reach me
-
-<p align="left">
-  <a href="mailto:arhaan77pro@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/arhaan07/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/arhaan77pro-cmyk"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-</p>
-
-- 📧 **Email:** arhaan77pro@gmail.com
-- 📍 **Location:** Patna, India
-- 💬 **Ask me about:** SQL, Python for data analysis, dashboards, funnel analysis, or breaking into data analytics as a first-year student
+**Concepts:** LLM tool calling · Structured outputs · Embeddings · Hybrid search · Reciprocal rank fusion · Retrieval evaluation (MRR, Recall@k) · Database schema design
 
 ---
 
+## 🔭 What I'm working on next
+
+- Cross-encoder reranking for vague queries
+- Incremental indexing for a constantly changing jobs feed
+- LLM-as-judge evals for agent replies
+
+---
+
+## 🎓 Education, experience and certifications
+
+- **B.Tech, Mathematics and Computing**, BCE Patna (2026 - 2030, expected)
+- **Deloitte Australia** Data Analytics Job Simulation (Forage): Excel analysis, Tableau dashboard, client presentation
+- **Tata Group** Data Visualization Job Simulation (Forage): business questions to dashboards and stakeholder insights
+
+---
+
+## 📫 Get in touch
+
+- 📧 arhaan77pro@gmail.com
+- 💼 [linkedin.com/in/arhaan07](https://www.linkedin.com/in/arhaan07/)
+- 📍 Patna, India
+
 <p align="center">
-  <i>"Without data, you're just another person with an opinion."</i><br>
-  ⭐ Thanks for stopping by!
+  <i>Measure it, then improve it.</i>
 </p>
