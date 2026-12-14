@@ -1,125 +1,130 @@
-<h1 align="center">Hi, I'm Arhaan Alam 👋</h1>
+Hi, I'm Arhaan Alam 👋
+Aspiring Data Analyst | Python | SQL | Excel | Data Visualization
+
+🎓 B.Tech Mathematics & Computing @ BCE Patna (2026–2030)
+
+I'm passionate about turning raw data into meaningful insights and solving real-world problems through data analysis.
+
+I enjoy working with datasets, uncovering patterns, evaluating trends, performing statistical analysis, and translating findings into actionable business insights.
 
 <p align="center">
-  <b>Software Engineer Intern candidate</b><br>
-  LLM agents · Semantic search · Python backends<br>
-  B.Tech Mathematics &amp; Computing @ BCE Patna
+<img src="https://img.shields.io/badge/Open%20to-Data%20Analyst%20Internships-2ea44f?style=for-the-badge" alt="Open to Data Analyst Internships">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-Software%20Engineering%20Internships-2ea44f?style=for-the-badge" alt="Open to internships">
+<a href="https://www.linkedin.com/in/arhaan07/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:arhaan77pro@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://github.com/arhaan77pro-cmyk"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/arhaan07/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:arhaan77pro@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/arhaan77pro-cmyk/job-search"><img src="https://img.shields.io/badge/Featured%20Project-job--search-181717?style=for-the-badge&logo=github&logoColor=white" alt="job-search"></a>
-</p>
+👨‍💻 About Me
 
----
+I'm a Mathematics and Computing student interested in data analytics, business intelligence, and data-driven decision-making.
 
-## 👨‍💻 About me
+My experience includes analyzing customer behavior, working with structured datasets, building SQL-based analysis workflows, and evaluating analytical results using statistical and performance metrics.
 
-First-year B.Tech student who likes building things that retrieve, rank and reason over data. I started in data analytics and moved into **LLM agents, search and backend engineering**. I measure my work with evals instead of guessing.
+📊 Analyzed e-commerce funnel data to identify customer drop-off points and conversion bottlenecks.
+🐍 Use Python, Pandas and NumPy for data exploration and analysis.
+🗄️ Work with SQL and SQLite for structured data querying and management.
+📈 Interested in statistical analysis, KPI tracking and data visualization.
+🏆 2nd place in a college ideathon pitching competition.
+🚀 Featured Projects
+1. E-commerce Funnel Analysis
 
-- 🔎 Built a hybrid search engine and a tool-calling agent, evaluated on 35 hand-labeled queries
-- 🗄️ Designed a normalised SQL schema with per-user profiles
-- 🧪 Care about reliability: validated outputs, retries and guardrails
-- 🏆 2nd place, college ideathon pitching competition
+View Project →
 
----
+Tools: Python | SQL | Excel
 
-## 🚀 Featured project: [job-search](https://github.com/arhaan77pro-cmyk/job-search)
+Analyzed 21,663 e-commerce events across 10,000 sessions to understand customer purchasing behavior and identify conversion bottlenecks.
 
-Hybrid job retrieval over 4,000 LinkedIn postings, with an evaluation harness and a career agent on top.
+Performed data cleaning and exploratory data analysis.
+Calculated conversion rates and drop-off percentages across funnel stages.
+Identified checkout-to-purchase as the largest conversion bottleneck.
+Conducted statistical testing across customer segments.
+Estimated potential revenue impact from conversion improvements.
+Reproduced analytical findings using SQL and Python.
 
-```mermaid
-flowchart LR
-    Q[User query] --> B[BM25 keyword ranking]
-    Q --> V[Embedding search]
-    B --> F[Reciprocal rank fusion]
-    V --> F
-    F --> R[Top-k jobs]
-    A[Career agent] -->|search_jobs| F
-    A -->|mark_job, skill_gap, update_profile| D[(SQLite)]
-```
+Key takeaway: Used customer journey analysis to identify where businesses could improve their conversion performance.
 
-**Results on 35 hand-labeled queries**
+2. Credit Card Fraud Detection
 
-| Mode | MRR | Recall@10 | Precision@10 |
-|---|---|---|---|
-| BM25 | 0.861 | 0.540 | 0.711 |
-| Embeddings | 0.874 | 0.615 | 0.763 |
-| **Hybrid** | **0.900** | 0.602 | 0.760 |
+View Project →
 
-- On descriptive queries like "protect company systems from hackers", BM25 fell to **0.37 Recall@10** versus **0.63** for embeddings.
-- The agent once claimed to save a job without calling the tool. I fixed it with search-result grounding, id validation and a code-level guard.
+Tools: Python | Pandas | Scikit-learn | Matplotlib
 
-`Python` `SQLite` `FastAPI` `sentence-transformers` `Pydantic` `Streamlit`
+Explored transaction data and developed a machine learning classification workflow to investigate fraudulent transactions.
 
----
+Performed exploratory analysis of transaction patterns.
+Worked with imbalanced datasets.
+Applied classification techniques.
+Evaluated model performance using precision, recall and F1-score.
+Explored the importance of reliable fraud identification.
+3. Job Search Analytics & Hybrid Retrieval
 
-## 📂 More projects
+View Project →
 
-| Project | What it does | Stack |
-|---|---|---|
-| [E-commerce Funnel Analysis](https://github.com/arhaan77pro-cmyk/ecommerce-funnel-analysis) | Found where users drop off across funnel stages; calculated conversion and drop-off rates to pinpoint the biggest bottlenecks | `SQL` `Python` `Excel` |
-| [Credit Card Fraud Detection](https://github.com/arhaan77pro-cmyk/Credit-Card-Fraud-Detection-) | Cleaned imbalanced transaction data and built a classifier, evaluated with precision, recall and F1-score | `Python` `Pandas` `Scikit-learn` `Matplotlib` |
+Tools: Python | SQL | SQLite | Sentence Transformers
 
----
+Developed a hybrid job retrieval system using over 4,000 job postings.
 
-## 🛠️ Tech stack
+Worked with structured job posting data.
+Implemented keyword and semantic retrieval.
+Combined retrieval methods using Reciprocal Rank Fusion.
+Evaluated search performance using MRR, Recall@10 and Precision@10.
+Designed an evaluation framework using 35 hand-labeled queries.
+Explored structured data management and analytical evaluation.
 
-**Languages and backend**
+Hybrid retrieval results:
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+Metric	BM25	Embeddings	Hybrid
+MRR	0.861	0.874	0.900
+Recall@10	0.540	0.615	0.602
+Precision@10	0.711	0.763	0.760
+🛠️ Technical Skills
 
-**LLM, search and ML**
+Programming & Data Analysis
 
-![Hugging Face](https://img.shields.io/badge/sentence--transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+!Python !Pandas !NumPy
 
-**Tools and analytics**
+Databases
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+!SQL !SQLite
 
-**Concepts:** LLM tool calling · Structured outputs · Embeddings · Hybrid search · Reciprocal rank fusion · Retrieval evaluation (MRR, Recall@k) · Database schema design
+Business Intelligence & Visualization
 
----
+!Excel !Tableau !Matplotlib
 
-## 🔭 What I'm working on next
+Machine Learning & Tools
 
-- Cross-encoder reranking for vague queries
-- Incremental indexing for a constantly changing jobs feed
-- LLM-as-judge evals for agent replies
+!Scikit-learn !Jupyter !Git !GitHub
 
----
+Core Concepts
 
-## 🎓 Education, experience and certifications
+Exploratory Data Analysis (EDA) · Data Cleaning · Statistical Analysis · Hypothesis Testing · KPI Analysis · Funnel Analysis · Data Visualization · Classification · Retrieval Evaluation
 
-- **B.Tech, Mathematics and Computing**, BCE Patna (2026 - 2030, expected)
-- **Deloitte Australia** Data Analytics Job Simulation (Forage): Excel analysis, Tableau dashboard, client presentation
-- **Tata Group** Data Visualization Job Simulation (Forage): business questions to dashboards and stakeholder insights
+📚 Certifications & Virtual Experience
+Deloitte Australia – Data Analytics Job Simulation (Forage)
+Excel-based analysis, Tableau dashboards and client presentation.
+Tata Group – Data Visualization Job Simulation (Forage)
+Translating business questions into dashboards and stakeholder insights.
+🔭 Currently Learning
+Advanced SQL: CTEs, Window Functions and Complex Joins.
+Power BI and interactive business dashboards.
+Advanced Excel and data visualization.
+Statistical analysis and business intelligence.
+Building end-to-end data analytics projects.
+🎓 Education
 
----
+B.Tech – Mathematics and Computing
 
-## 📫 Get in touch
+BCE Patna | 2026–2030 (Expected)
 
-- 📧 arhaan77pro@gmail.com
-- 💼 [linkedin.com/in/arhaan07](https://www.linkedin.com/in/arhaan07/)
-- 📍 Patna, India
+📫 Let's Connect
+📧 Email: arhaan77pro@gmail.com
+💼 LinkedIn: linkedin.com/in/arhaan07
+🐙 GitHub: github.com/arhaan77pro-cmyk
+📍 Patna, India
 
 <p align="center">
-  <i>Measure it, then improve it.</i>
+<i>Turning data into insights, and insights into decisions.</i>
 </p>
